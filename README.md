@@ -9,9 +9,9 @@ A simple Python calculator module with basic arithmetic operations.
 - Multiplication
 - Division (with zero-division protection)
 
-## Instalation
+## Installation
 
-No external dependencies required. Just clone this repositry and run:
+No external dependencies required. Just clone this repository and run:
 
 ```bash
 python calculator.py
